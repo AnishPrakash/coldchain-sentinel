@@ -1,0 +1,11 @@
+# secrets
+.env
+.env.*
+!.env.example
+credentials.env
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
